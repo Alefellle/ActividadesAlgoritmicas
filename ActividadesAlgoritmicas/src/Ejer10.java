@@ -18,8 +18,9 @@ public class Ejer10 {
 	
 	private static void recorrernumero() throws IOException {
 		int sunumero= pedirnumero();
+		int numeroparar = limitedetabla();
 		
-		for (int i = 1; i <= 10; i++) {
+		for (int i = 1; i <= numeroparar; i++) {
 			int numeroamultiplicar = i;
 			int resultado  = sunumero*numeroamultiplicar;
 			System.out.println( sunumero + " x " + numeroamultiplicar+ " = " + resultado);
@@ -28,6 +29,27 @@ public class Ejer10 {
 	}
 	
 	public static int limitedetabla() {
+		int numero = 0;
+		boolean valido = false;
+		
+		while (!valido) {
+			try {
+				System.out.println("Dime el numero hasta el que multiplicar");
+				numero = Integer.parseInt(entrada.readLine());
+				
+				if (numero > 0) {
+					valido = true;
+					
+				}else {
+					System.out.println("Este numero tiene que ser mayor que 0 ");
+				}
+				
+			} catch (Exception e) {
+				System.out.println("Error al introducir el numero ");
+			}
+		}
+		
+		return numero;
 		
 	}
 	
@@ -38,7 +60,7 @@ public class Ejer10 {
 		
 		while (!valido) {
 			try {
-				System.out.println("Dime el numero hasta el que quires contar");
+				System.out.println("Dime el numero que quieres multiplicar");
 				numero = Integer.parseInt(entrada.readLine());
 				
 				if (numero > 0) {
