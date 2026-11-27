@@ -18,7 +18,7 @@ public class Ejer9 {
 	private static void recorrernumero() throws IOException {
 		int sunumero= pedirnumero();
 		
-		for (int i = 1; i < sunumero; i++) {
+		for (int i = 1; i <= sunumero; i++) {
 			System.out.println("Numero " + i);
 		}
 		
