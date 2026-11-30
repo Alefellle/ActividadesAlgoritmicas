@@ -9,17 +9,23 @@ public class ejer12 {
 	
 	static BufferedReader entrada = new BufferedReader(new InputStreamReader(System.in));
 
-	public static void main(String[] args) {
+	public static void main(String[] args) throws IOException {
 			/*Adivina el número   El programa elige un número secreto 
 			 * (puede ser una constante al principio).
 			 *  El usuario intenta adivinarlo y recibe pistas de “mayor” o “menor”. 
 			 *  Al acertar, muestra el número de intentos. */
 		
 		
-		}
+		adivinarnumero();
 	
-	public static int numeroaleatorio() {		
-		int numeroaleatorio = (int) Math.random()*101;
+	}
+	
+	
+	
+	
+	
+	public static int generarnumeroaleatorio() {		
+		int numeroaleatorio = (int) (Math.random()*101);
 		return numeroaleatorio;
 	}
 	
@@ -30,10 +36,10 @@ public class ejer12 {
 		
 		while (!valido) {
 			try {
-				System.out.println("Dime el numero hasta el que quires contar");
+				System.out.println("Dime que numero que  crees que es");
 				numero = Integer.parseInt(entrada.readLine());
 				
-				if (numero > 0) {
+				if (numero >= 0) {
 					valido = true;
 					
 				}else {
@@ -46,6 +52,32 @@ public class ejer12 {
 		}
 		
 		return numero;
+		
+	}
+	
+	public static void adivinarnumero() throws IOException {
+		int numeroelegido = pedirnumero();
+		int numeroaleatorio = generarnumeroaleatorio();
+		System.out.println(numeroaleatorio);
+		boolean acertado  = false;
+		
+		
+		while (!acertado) {
+			if (numeroelegido == numeroaleatorio) {
+				System.out.println("Has acertado el numero");
+				acertado = true;
+			}else if (numeroelegido > numeroaleatorio) {
+				System.out.println("El un numero secreto es menor");
+				numeroelegido = pedirnumero();
+			}else{
+				System.out.println("El un numero secreto es mayor");
+				numeroelegido = pedirnumero();
+			}
+				
+			
+			
+			
+		}
 		
 	}
 
