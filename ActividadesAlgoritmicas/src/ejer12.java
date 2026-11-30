@@ -58,20 +58,23 @@ public class ejer12 {
 	public static void adivinarnumero() throws IOException {
 		int numeroelegido = pedirnumero();
 		int numeroaleatorio = generarnumeroaleatorio();
-		System.out.println(numeroaleatorio);
 		boolean acertado  = false;
-		
+		int contador = 1;
 		
 		while (!acertado) {
 			if (numeroelegido == numeroaleatorio) {
 				System.out.println("Has acertado el numero");
+				System.out.println("El numero de intestos que has hecho es " + contador);
 				acertado = true;
 			}else if (numeroelegido > numeroaleatorio) {
 				System.out.println("El un numero secreto es menor");
 				numeroelegido = pedirnumero();
+				contador++;
 			}else{
 				System.out.println("El un numero secreto es mayor");
 				numeroelegido = pedirnumero();
+				contador++;
+				
 			}
 				
 			
