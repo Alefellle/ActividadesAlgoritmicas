@@ -38,24 +38,23 @@ public class Ejer13 {
 		String contraseñasecreta = pedircontraseñasecreta() ;
 		String contraseñaintento = pedirinteentocontraseña();
 		boolean acertado = false;
-		int contador = 1;
+		int contador = 1; 
+			
 		
-		 
-		
-		
-		
-		while (!acertado && contador < 6) {
-			if (contraseñasecreta == contraseñaintento) {
+		while (!acertado ) {
+			if (contador>5 ) {
+				System.out.println("Se te han acabado los intentos");
+				break;
+				}
+			else if (contraseñasecreta.equals(contraseñaintento)) {
 				System.out.println("has acertado la contraseña ");
-				System.out.println("Lo has intentado " + contador + "veces");
+				System.out.println("Lo has intentado " + contador + " veces");
 				acertado = true;
 				
 			}else if (contador <=5) {
 				System.out.println("No has acertado la contraseña,Prueba otra vez   ");
 				contraseñaintento= pedirinteentocontraseña();
 				contador++;	
-			}else {
-				System.out.println("Se te han acabado los intentos ");
 			}
 				
 						
