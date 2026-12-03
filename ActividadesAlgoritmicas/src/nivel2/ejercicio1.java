@@ -18,7 +18,7 @@ public class ejercicio1 {
 		
 		while (!valido) {
 			try {
-				System.out.println("Dime que numero que  crees que es");
+				System.out.println("Dime que quieres poner al test");
 				numero = Integer.parseInt(entrada.readLine());
 				
 				if (numero >= 0) {
@@ -39,11 +39,34 @@ public class ejercicio1 {
 	
 	public static void analisis() throws IOException {
 		int numero = pedirnumero();
+		int copia = numero;
+		int cifras = 0;
+		int suma = 0;
+		int mayor = 0;
 		
-		for (int i = 0; i < numero; i++) {
+		
+		
+		while (copia > 0) {
+			int cifra = copia % 10;
+			cifras++;
+			suma +=  cifra;
 			
+			if(mayor < cifra) {
+				mayor = cifra;
+			}
+			copia = copia /10;	
+			int i = 0;
+			i++;
+				
 			
-		}
+		
+			}
+		System.out.println("La cifra mas alta  es " + mayor);
+		System.out.println("Tu numero es " + numero );
+		System.out.println("La suma total de los numeros es: " + suma);
+		
+					
+				
 		
 	}
 
