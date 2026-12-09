@@ -44,10 +44,12 @@ public class ejercicio2 {
 		int copia = numero;
 		int acumulador = 0;
 		
+		
 		while (copia > 0) {
 			int cifra= copia % 10;
 			acumulador = acumulador* 10 +cifra;
 			copia = copia /10;
+			
 			
 		}
 		

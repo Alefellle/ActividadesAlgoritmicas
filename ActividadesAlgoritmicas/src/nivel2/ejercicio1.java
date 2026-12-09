@@ -50,7 +50,7 @@ public class ejercicio1 {
 			int cifra = copia % 10;
 			cifras++;
 			suma +=  cifra;
-			
+			 
 			if(mayor < cifra) {
 				mayor = cifra;
 			}
