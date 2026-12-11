@@ -47,7 +47,7 @@ public class ejercicio6 {
 		while (finalizado == false && numero != 0) {
 			
 			
-			if (numero > 0 && numero != 0 ) {
+			if ( numero != 0 ) {
 				positivos++;
 				
 			} else {
@@ -65,10 +65,10 @@ public class ejercicio6 {
 			
 			acumulador =+ numero;
 			
-			media = acumulador
+			media = acumulador;
 			
 			
-			
+			// esto ya esta hecho seria añadir bien el acumulador para que guarde los numeros i luego una variable que cada vez que le den un numero se sume para que se dividiera entre el acumulador para sacar la media
 			
 			
 			
