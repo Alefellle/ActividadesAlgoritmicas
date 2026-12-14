@@ -9,6 +9,8 @@ import java.util.zip.ZipEntry;
 public class ejercicio13 {
 	
 	 static BufferedReader entrada = new BufferedReader(new InputStreamReader(System.in));
+	 
+	 static int dinero = 1000;
 
 	public static void main(String[] args) throws IOException {
 		menu();
@@ -21,10 +23,11 @@ public class ejercicio13 {
 
         do {
             System.out.print("\n=== Menu ===\n" +
-                    "[1] Ingresar Dinero\n" +
-                    "[2] Retirar Dinero\n" +
-                    "[3] Salir\n" +
-                    "Introduzca acción (1-3): ");
+            		"[1] Consultar Dinero\n" +
+                    "[2] Ingresar Dinero\n" +
+                    "[3] Retirar Dinero\n" +
+                    "[4] Salir\n" +
+                    "Introduzca acción (1-4): ");
 
             try {
                 eleccion = Integer.parseInt(entrada.readLine());
@@ -38,33 +41,36 @@ public class ejercicio13 {
 
 
             switch (eleccion) {
-                case 1:
+            	case 1:
+            		consultarsaldo();
+            		break;
+                case 2:
                     ingresardinero();
                     break;
 
-                case 2:
+                case 3:
                 	retirardinero();
                     break;
 
-                case 3:
-                    System.out.println("Saliendo del programa..."); // este es el ultimo i es para salir del programa 
+                case 4:
+                    System.out.println("Saliendo del programa...");  
                     break;                 	
 
                 default:
                     System.out.println("Opción no válida. Debes elegir entre 1 y 3.");
                     break;
             }
-        } while (eleccion !=3);
+        } while (eleccion !=4);
 	}
-	public static int generardinero() {
-		int dinero = 1000;
+	
+
+	private static void consultarsaldo() {
+		System.out.println("Tienes " + dinero + "€");
 		
-		return dinero;
 		
 	}
 
 	private static void ingresardinero() throws IOException {
-		int dinero = generardinero();
 		
 		int dineroanyadido = 0 ;
 		
@@ -73,12 +79,16 @@ public class ejercicio13 {
 		
 		if (dineroanyadido > 1000) {
 			System.out.println("No puedes añadir mas de 1000€ ");
-		}else {
+		}else if (dineroanyadido >1) {
 			
 			dinero = dinero + dineroanyadido;
+			System.out.println("La cantidad que tienes ahora es: " +dinero +"€");
+			
 		}
+			
+			
 		
-		System.out.println("La cantidad que tienes ahora es: " +dinero);
+		
 		
 		
 		
@@ -87,7 +97,6 @@ public class ejercicio13 {
 	}
 
 	private static void retirardinero() throws IOException {
-		int dinero = generardinero();
 		int quitardinero = 0;
 		
 		System.out.println("Dime la cantidad que quieres retirar");
@@ -95,11 +104,16 @@ public class ejercicio13 {
 		
 		if (quitardinero > dinero) {
 			System.out.println("No puedes quitar mas retirar mas dineo del que tienes");
-		}else {
+			System.out.println("Tienes " + dinero + "€");
+		}else if (quitardinero > 0) {
 			dinero  =dinero - quitardinero;
-		}
+			System.out.println("La cantidad que tienes ahora es: " +dinero + "€");
 			
-		System.out.println("La cantidad que tienes ahora es: " +dinero);
+		} 
+			
+		
+			
+		
 	}
 
 }
