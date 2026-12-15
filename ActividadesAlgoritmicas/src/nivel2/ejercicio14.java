@@ -58,9 +58,8 @@ public class ejercicio14  {
 		 * Gestiona el caso de que no se haya introducido ninguna nota válida. */
 		
 		double nota = pedirnota();
-		int notapositiva = 0;
 		double media = 0;
-		double numerodenotas = 0;
+		int numerodenotas = 0;
 		double acumulador = 0;
 		double notaalta = 0;
 		int personasaprobadas = 0;
