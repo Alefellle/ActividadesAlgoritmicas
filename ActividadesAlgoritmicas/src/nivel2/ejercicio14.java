@@ -57,7 +57,7 @@ public class ejercicio14  {
 		 *  Al terminar, muestra la media, la nota más alta y cuántas personas han aprobado —nota igual o superior a 5—. 
 		 * Gestiona el caso de que no se haya introducido ninguna nota válida. */
 		
-		double nota = pedirnota();
+		double nota = 0;
 		double media = 0;
 		int numerodenotas = 0;
 		double acumulador = 0;
@@ -67,40 +67,37 @@ public class ejercicio14  {
 		
 		
 		
-		while (!valido) {
+		while (!valido ) {
 			
 			nota = pedirnota();
 			
 			
-			numerodenotas++;
 			
-			if (nota > 0) {
+			
+			if (nota >=0 ) {
 				acumulador += nota;
-				
+				numerodenotas++;
+				media= acumulador / numerodenotas;
 			}
-			
 			
 			if (nota > notaalta) {
 				notaalta = nota;
 			}
 			
-			if (nota >= 4) {
+			if (nota >= 5  ) {
 				personasaprobadas++;
 				
 			}
 			if (nota == -1) {
 				valido = true;
-				
-				
-				media= acumulador / numerodenotas;
-				
-				
 			}
+			
+			
 			
 		}
 		
 		
-		
+		System.out.println("");
 		System.out.println("La media de los alumnos es: " + media);
 		System.out.println("La nota mas alta es: " + notaalta);
 		System.out.println("El numero de personas que han aprobado es: " + personasaprobadas);
