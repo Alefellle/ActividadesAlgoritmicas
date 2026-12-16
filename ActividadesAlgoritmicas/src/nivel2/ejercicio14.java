@@ -98,9 +98,9 @@ public class ejercicio14  {
 		
 		
 		System.out.println("");
-		System.out.println("La media de los alumnos es: " + media);
-		System.out.println("La nota mas alta es: " + notaalta);
-		System.out.println("El numero de personas que han aprobado es: " + personasaprobadas);
+		System.out.println("La media de los alumnos es esta: " + media);
+		System.out.println("La nota mas alta es esta: " + notaalta);
+		System.out.println("El numero de personas que han aprobado es esta: " + personasaprobadas);
 		
 		
 		
