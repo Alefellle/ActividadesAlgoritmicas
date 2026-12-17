@@ -29,7 +29,7 @@ public class ejercicio15 {
 	}
 	
 	
-	public static int pedirnumero() throws IOException {
+	public static int pedirnumero()  {
 		int numero = 0;
 		boolean valido = false;
 		
@@ -45,7 +45,7 @@ public class ejercicio15 {
 					System.out.println("Este numero tiene que ser mayor que 0 ");
 				}
 				
-			} catch (Exception e) {
+			} catch (IOException e) {
 				System.out.println("Error al introducir el numero ");
 			}
 		}
@@ -60,7 +60,10 @@ public class ejercicio15 {
 		boolean acertado  = false;
 		int contador = 0;
 		
-		
+		/*15. Adivina con intentos limitados   El programa debe elegir un número secreto entre 1 y 100. 
+		 * El usuario dispone de 7 intentos y recibe pistas de “mayor” o “menor”.
+		 *  Al terminar, muestra si ha ganado o perdido y cuántos intentos ha utilizado. 
+		 *  Las entradas fuera del intervalo no consumen intentos. */
 		
 		while (!acertado) {
 			if (numeroelegido == numeroaleatorio) {
@@ -75,9 +78,6 @@ public class ejercicio15 {
 				System.out.println("El un numero secreto es mayor");
 				numeroelegido = pedirnumero();
 				contador++;
-			}else if (numeroelegido = 0 && numeroelegido > 100) {
-				System.out.println("Tiene que ser un numero que no sea mayor de 100 ");
-				
 			}
 			else {
 				System.out.println("Se te han acabado los intentos");
