@@ -108,6 +108,8 @@ public class RetoFinal {
 	public static void simularpartido() {
 		int puntos1jugador =0;
 		int puntos2jugador =0;
+		int sets1jugador=0;
+		int sets2jugador=0;
 		int sets = 0;
 		boolean valido = false;
 		
@@ -115,28 +117,74 @@ public class RetoFinal {
 			puntos1jugador =pedirpuntos1jugador() ;
 			puntos2jugador =pedirpuntos2jugador() ;
 			
-			sets ++;
+			if (sets == 0) {
+				int puntos1set1jugador = puntos1jugador;
+				int puntos1set2jugador = puntos2jugador;
+				sets ++;
+				if (puntos1set1jugador > puntos1set2jugador) {
+					sets1jugador++;
+				}else {
+					sets2jugador++;
+				}
+				puntos1jugador =pedirpuntos1jugador() ;
+				puntos2jugador =pedirpuntos2jugador() ;
+			}
+			
+			else if (sets == 1 ) {
+				int puntos2set1jugador = puntos1jugador;
+				int puntos2set2jugador = puntos2jugador;
+				sets ++;
+				if (puntos2set1jugador > puntos2set2jugador) {
+					sets1jugador++;
+				}else {
+					sets2jugador++;
+				}
+				puntos1jugador =pedirpuntos1jugador() ;
+				puntos2jugador =pedirpuntos2jugador() ;
+			}
+			
+			else if (sets == 2 ) {
+				int puntos3set1jugador = puntos1jugador;
+				int puntos3set2jugador = puntos2jugador;
+				sets ++;
+				if (puntos3set1jugador > puntos3set2jugador) {
+					sets1jugador++;
+				}else {
+					sets2jugador++;
+				}
+				puntos1jugador =pedirpuntos1jugador() ;
+				puntos2jugador =pedirpuntos2jugador() ;
+			}
+			
 			
 			if (sets <3 ) {
 				valido = true;
+			}else if (sets == 2 ) {
+				int puntos4set1jugador = puntos1jugador;
+				int puntos4set2jugador = puntos2jugador;
+				sets ++;
+				
+				
+				puntos1jugador =pedirpuntos1jugador() ;
+				puntos2jugador =pedirpuntos2jugador() ;
 			}else if (sets < 5) {
 				puntos1jugador= pedirpuntos1jugador();
 				puntos2jugador= pedirpuntos2jugador();
 				
 			} 
-				
-			
-			
-			
 			
 		}
 		
-		
-		
-		
-		
-		
 	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 
 }
